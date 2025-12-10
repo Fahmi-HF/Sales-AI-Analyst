@@ -417,7 +417,7 @@ if st.session_state['data_ready']:
 
 else:
     st.title("🚀 Sales Intelligence Engine")
-    st.markdown("### Ubah Data Penjualan Menjadi Strategi Bisnis dalam Detik.")
+    st.markdown("### Ubah Data Penjualan Menjadi Strategi Bisnis dalam Hitungan Detik.")
     
     col1, col2, col3 = st.columns(3)
     with col1:
