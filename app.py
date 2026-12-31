@@ -358,8 +358,8 @@ if st.session_state['data_ready']:
             future_df['pred_turnover'] = future_df['pred'] * product_price_map[target_prod]
             
             # Aggregasi Bulanan untuk Grafik & Insight
-            pred_m = future_df.set_index('order_date').resample('M')['pred_turnover'].sum().reset_index()
-            hist_m = hist_prod.set_index('order_date').resample('M')['turnover'].sum().reset_index()
+            pred_m = future_df.set_index('order_date').resample('ME')['pred_turnover'].sum().reset_index()
+            hist_m = hist_prod.set_index('order_date').resample('ME')['turnover'].sum().reset_index()
             
             # --- AI INSIGHT GENERATOR ---
             # Hitung total omzet histori N bulan terakhir (sesuai durasi prediksi)
